@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="24" fill="#060d24"/>
+  <path d="M64 14 L106 28 V64 C106 90 86 106 64 114 C42 106 22 90 22 64 V28 Z" fill="#0f235e" stroke="#ffd900" stroke-width="5"/>
+  <circle cx="64" cy="60" r="24" fill="#00e5ff" opacity="0.18"/>
+  <circle cx="64" cy="60" r="20" fill="#ffd900" stroke="#060d24" stroke-width="3"/>
+  <polygon points="64,46 76,55 71,70 57,70 52,55" fill="#060d24"/>
+</svg>

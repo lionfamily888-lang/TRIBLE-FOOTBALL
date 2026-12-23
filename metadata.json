@@ -1,0 +1,6 @@
+{
+  "name": "La Liga 3D",
+  "description": "Fast-paced 3D arcade football game featuring all 20 La Liga clubs with touch joystick, keyboard controls, smart AI, and procedural stadium atmosphere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
